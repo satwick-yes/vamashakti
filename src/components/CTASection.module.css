@@ -1,0 +1,82 @@
+.section {
+  position: relative;
+  padding: 130px 0;
+  background: linear-gradient(135deg, #FDF8FF 0%, #FFF0F8 50%, #F0FDFC 100%);
+  overflow: hidden;
+  border-top: 1px solid rgba(107, 15, 160, 0.08);
+  border-bottom: 1px solid rgba(107, 15, 160, 0.08);
+}
+
+.threeWrapper {
+  position: absolute;
+  inset: 0;
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(255,255,255,0.7) 0%, rgba(255,255,255,0.95) 100%);
+  pointer-events: none;
+}
+
+.content {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+}
+
+.inner {
+  max-width: 720px;
+  text-align: center;
+}
+
+.title {
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  margin: 12px 0 20px;
+  line-height: 1.12;
+  color: #0F0520;
+}
+
+.desc {
+  font-size: clamp(0.98rem, 1.5vw, 1.12rem);
+  line-height: 1.85;
+  color: #6B5B85;
+  margin-bottom: 44px;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 44px;
+}
+
+/* Trust signals */
+.trustRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.trustItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: #3D1A5C;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.trustCheck {
+  color: #0D9488;
+  font-weight: 800;
+  font-size: 1rem;
+}

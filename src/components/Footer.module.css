@@ -1,0 +1,162 @@
+.footer {
+  background: #FDF8FF;
+  position: relative;
+  padding: 84px 0 0;
+  border-top: 1px solid rgba(107, 15, 160, 0.08);
+}
+
+.topBorder {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #E01F7A, #B5179E, #0D9488);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr 1.2fr;
+  gap: 60px;
+}
+
+/* Brand col */
+
+.logoRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.footerLogoImg {
+  height: 52px;
+  width: auto;
+  object-fit: contain;
+}
+
+.brandDesc {
+  font-size: 0.9rem;
+  line-height: 1.75;
+  color: #6B5B85;
+  max-width: 340px;
+  margin-bottom: 20px;
+}
+
+.tagline {
+  font-size: 0.78rem;
+  letter-spacing: 0.15em;
+  font-weight: 700;
+  color: #E01F7A;
+}
+
+/* Cols */
+
+.colTitle {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #3D1A5C;
+  margin-bottom: 22px;
+}
+
+.linkList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footerLink {
+  font-size: 0.9rem;
+  color: #6B5B85;
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+  display: inline-block;
+}
+
+.footerLink:hover {
+  color: #E01F7A;
+  transform: translateX(4px);
+}
+
+/* Contact */
+.contactList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.contactItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.contactIcon {
+  font-size: 1rem;
+  margin-top: 1px;
+}
+
+.contactLink {
+  font-size: 0.9rem;
+  color: #6B5B85;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  line-height: 1.5;
+  word-break: break-all;
+}
+
+.contactLink:hover {
+  color: #0D9488;
+}
+
+.donateBtn {
+  font-size: 0.85rem;
+  padding: 10px 24px;
+}
+
+/* Bottom bar */
+.bottomBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 0;
+  margin-top: 64px;
+  border-top: 1px solid rgba(107, 15, 160, 0.08);
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.copyright,
+.madeWith {
+  font-size: 0.85rem;
+  color: #6B5B85;
+}
+
+.madeWith {
+  color: #E01F7A;
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bottomBar {
+    flex-direction: column;
+    text-align: center;
+  }
+}

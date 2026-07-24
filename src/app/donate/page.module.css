@@ -1,0 +1,206 @@
+.pageHero {
+  position: relative;
+  padding: 160px 0 80px;
+  background: linear-gradient(135deg, #FFFFFF 0%, #FDF8FF 50%, #FFF5FA 100%);
+  overflow: hidden;
+  border-bottom: 1px solid rgba(107, 15, 160, 0.08);
+}
+
+.heroGlow {
+  position: absolute;
+  top: -80px;
+  right: 5%;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(224,31,122,0.12) 0%, transparent 70%);
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+.heroTitle {
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  margin: 12px 0 16px;
+  color: #0F0520;
+}
+
+.heroDesc {
+  max-width: 600px;
+  font-size: 1.08rem;
+  color: #6B5B85;
+  line-height: 1.85;
+}
+
+/* Donate section */
+.donateSection {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FDF8FF 100%);
+}
+
+.tiersGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  align-items: stretch;
+}
+
+/* Tier cards */
+.tierCard {
+  position: relative;
+  padding: 46px 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+  background: #FFFFFF;
+  border: 1px solid rgba(107, 15, 160, 0.1);
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(107, 15, 160, 0.05);
+  transition: all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.tierCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 40px rgba(107, 15, 160, 0.12);
+}
+
+.tierFeatured {
+  background: #FFFFFF;
+  border-color: rgba(224, 31, 122, 0.35);
+  box-shadow: 0 12px 40px rgba(224, 31, 122, 0.15);
+  transform: scale(1.03);
+}
+
+.tierFeatured:hover {
+  transform: scale(1.03) translateY(-8px);
+  box-shadow: 0 20px 50px rgba(224, 31, 122, 0.22);
+}
+
+.popularBadge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--gradient-brand);
+  color: white;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 5px 18px;
+  border-radius: 20px;
+  white-space: nowrap;
+  box-shadow: 0 4px 14px rgba(224, 31, 122, 0.3);
+}
+
+.tierIcon {
+  width: 68px;
+  height: 68px;
+  border-radius: 18px;
+  border: 1px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+.tierName {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.tierAmount {
+  font-size: 3rem;
+  font-weight: 800;
+  font-family: 'Playfair Display', serif;
+  color: #0F0520;
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  line-height: 1;
+}
+
+.currency {
+  font-size: 1.6rem;
+  color: #6B5B85;
+}
+
+.period {
+  font-size: 0.85rem;
+  color: #6B5B85;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+}
+
+.perkList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+  width: 100%;
+  margin: 12px 0;
+}
+
+.perkItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: #3D1A5C;
+  line-height: 1.55;
+}
+
+.tierBtn {
+  width: 100%;
+  justify-content: center;
+  margin-top: auto;
+  padding: 14px;
+}
+
+/* Custom donate */
+.customDonate {
+  margin-top: 56px;
+}
+
+.customCard {
+  padding: 48px;
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  background: #FFFFFF;
+  border: 1px solid rgba(107, 15, 160, 0.08);
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(107, 15, 160, 0.05);
+}
+
+.customCard h3 {
+  font-size: 1.6rem;
+  color: #0F0520;
+}
+
+.customCard p {
+  font-size: 0.98rem;
+  color: #6B5B85;
+}
+
+@media (max-width: 960px) {
+  .tiersGrid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .tierFeatured {
+    transform: none;
+  }
+  .tierFeatured:hover {
+    transform: translateY(-8px);
+  }
+}

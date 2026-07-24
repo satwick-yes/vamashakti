@@ -1,0 +1,123 @@
+.section {
+  background: linear-gradient(180deg, #FFF5FA 0%, #FFFFFF 100%);
+  padding-bottom: 90px;
+  position: relative;
+}
+
+.section::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(217,119,6,0.2), transparent);
+}
+
+.header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 52px;
+}
+
+.header h2 {
+  font-size: clamp(1.8rem, 3.5vw, 3rem);
+  margin: 10px 0 14px;
+  color: #0F0520;
+}
+
+.subtext {
+  font-size: 0.95rem;
+  color: #6B5B85;
+}
+
+/* Marquee */
+.marquee-wrapper {
+  position: relative;
+  padding: 16px 0;
+}
+
+.fadeLeft,
+.fadeRight {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 140px;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.fadeLeft {
+  left: 0;
+  background: linear-gradient(90deg, #FFFFFF, transparent);
+}
+
+.fadeRight {
+  right: 0;
+  background: linear-gradient(-90deg, #FFFFFF, transparent);
+}
+
+.partnerCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 32px;
+  min-width: 190px;
+  cursor: default;
+  background: #FFFFFF;
+  border: 1px solid rgba(107, 15, 160, 0.08);
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(107, 15, 160, 0.04);
+  flex-shrink: 0;
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.partnerCard:hover {
+  transform: translateY(-4px);
+  border-color: rgba(224, 31, 122, 0.25);
+  box-shadow: 0 10px 24px rgba(107, 15, 160, 0.08);
+}
+
+.partnerLogoFrame {
+  width: 140px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.partnerImg {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.partnerName {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #3D1A5C;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* CTA */
+.cta {
+  text-align: center;
+  margin-top: 56px;
+}
+
+.ctaText {
+  color: #6B5B85;
+  font-size: 0.98rem;
+}
+
+.ctaLink {
+  color: #E01F7A;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.ctaLink:hover {
+  color: #6B0FA0;
+  text-decoration: underline;
+}

@@ -1,0 +1,164 @@
+.pageHero {
+  position: relative;
+  padding: 160px 0 80px;
+  background: linear-gradient(135deg, #FFFFFF 0%, #FDF8FF 50%, #FFF5FA 100%);
+  overflow: hidden;
+  border-bottom: 1px solid rgba(107, 15, 160, 0.08);
+}
+
+.heroGlow {
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(13,148,136,0.1) 0%, transparent 70%);
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+.heroTitle {
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  margin: 12px 0;
+  color: #0F0520;
+}
+
+/* Mission/Vision */
+.mvSection {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FDF8FF 100%);
+}
+
+.mvGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+
+.mvCard {
+  padding: 44px;
+  text-align: center;
+  background: #FFFFFF;
+  border: 1px solid rgba(107, 15, 160, 0.08);
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(107, 15, 160, 0.06);
+}
+
+.mvIcon {
+  font-size: 2.6rem;
+  margin-bottom: 16px;
+}
+
+.mvTitle {
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+  color: #0F0520;
+}
+
+/* About */
+.aboutSection {
+  background: #FDF8FF;
+}
+
+.aboutGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.sectionTitle {
+  font-size: clamp(1.8rem, 3.5vw, 3rem);
+  margin: 12px 0 20px;
+  color: #0F0520;
+}
+
+.bannerImageContainer {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(107, 15, 160, 0.12);
+  border: 2px solid rgba(107, 15, 160, 0.1);
+}
+
+.bannerImg {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.bannerImageContainer:hover .bannerImg {
+  transform: scale(1.03);
+}
+
+/* Values */
+.valuesSection {
+  background: linear-gradient(180deg, #FDF8FF 0%, #FFFFFF 100%);
+}
+
+.valuesHeader {
+  text-align: center;
+  margin-bottom: 52px;
+}
+
+.valuesHeader h2 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  margin-top: 12px;
+  color: #0F0520;
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.valueCard {
+  padding: 38px 28px;
+  text-align: center;
+  background: #FFFFFF;
+  border: 1px solid rgba(107, 15, 160, 0.08);
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(107, 15, 160, 0.05);
+}
+
+.valueIcon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.valueTitle {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0F0520;
+  margin-bottom: 10px;
+}
+
+.valueDesc {
+  font-size: 0.88rem;
+  color: #6B5B85;
+  line-height: 1.7;
+}
+
+@media (max-width: 1024px) {
+  .valuesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .mvGrid,
+  .aboutGrid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 600px) {
+  .valuesGrid {
+    grid-template-columns: 1fr;
+  }
+}
